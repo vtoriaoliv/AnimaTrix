@@ -1,11 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Animatrix V2 - Catálogo de Animes</title>
+    <link rel="stylesheet" href="css/sytle.css">
 </head>
 <body>
+
+    <header>
+        <h1>Animatrix V2</h1>
+        <p>Desenvolvimento Web Front-End - SENAI</p>
+        
+        <div class="user-control">
+            <label for="input-idade">Sua Idade:</label>
+            <input type="number" id="input-idade" value="18" min="0" max="100">
+            <button onclick="atualizarIdade()">Atualizar Catálogo</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="anime-container" class="grid-container"></section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Atividade de Memória e Lógica</p>
+        <p>Professor: Heber Castro</p>
+    </footer>
+
+    <script src="Js/Index.js"></script>
     
+    <script>
+        function atualizarIdade() {
+            const novaIdade = document.getElementById('input-idade').value;
+            idadeUsuario = parseInt(novaIdade);
+            renderizarCatalogo(); 
+        }
+    </script>
 </body>
 </html>
